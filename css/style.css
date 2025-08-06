@@ -1,0 +1,87 @@
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f7fd;
+      padding: 50px 20px;
+    }
+
+    .highlight {
+      color: #2cb787;
+    }
+
+    .check-icon {
+      background-color: #2cb787;
+      color: white;
+      border-radius: 50%;
+      padding: 6px;
+      font-size: 14px;
+      width: 30px;
+      height: 30px;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .feature-item {
+      margin-bottom: 15px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      font-size: 36px;
+    }
+
+    .sub-text {
+      color: #6c757d;
+      font-size: 14px;
+    }
+
+    img {
+      border-radius: 10px;
+      max-width: 100%;
+      height: auto;
+    }
+        .service-card {
+      border-radius: 12px;
+      padding: 30px 25px;
+      background-color: #fff;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.06);
+      transition: 0.3s;
+    }
+
+    .service-card.active {
+      background-color: #2ca67a;
+      color: #fff;
+    }
+
+    .service-card i {
+      font-size: 35px;
+      margin-bottom: 20px;
+      color: #2ca67a;
+    }
+
+    .service-card.active i {
+      color: #fff;
+    }
+
+    .service-card h5 {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .service-card span {
+      color: #2ca67a;
+    }
+
+    .service-card.active span {
+      color: #fff;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .service-card.active p {
+      color: #fff;
+    }
